@@ -1,0 +1,23 @@
+{
+  "name": "hono-ssh-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "hono": "^4.6.1",
+    "node-ssh": "^13.2.0"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^1.11.2",
+    "@types/node": "^24.6.2",
+    "@types/node-ssh": "^11.0.0",
+    "typescript": "^5.9.3"
+  }
+}
